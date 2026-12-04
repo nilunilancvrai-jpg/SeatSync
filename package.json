@@ -1,0 +1,17 @@
+{
+  "name": "seatsync",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 backend/app.py",
+    "start": "python3 backend/app.py",
+    "build": "python3 backend/build_static.py",
+    "clean": "rm -rf dist",
+    "lint": "python3 -m py_compile backend/*.py && node -e \"const fs=require('fs'),cp=require('child_process'),p=require('path');function walk(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const f=path.join(d,e.name);if(e.isDirectory())walk(f);else if(f.endsWith('.js'))cp.execFileSync(process.execPath,['--check',f],{stdio:'inherit'});}}walk('public/js');\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
