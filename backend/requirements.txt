@@ -1,0 +1,4 @@
+# SeatSync Python backend runs purely on Python 3.11+ standard library (zero external pip dependencies).
+# Optional ASGI production stack:
+# fastapi>=0.115.0
+# uvicorn>=0.32.0
