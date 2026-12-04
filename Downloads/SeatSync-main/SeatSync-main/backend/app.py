@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
++#!/usr/bin/env python3
 """SeatSync Unified Python Application Server (Port 3000).
 
 Serves:
